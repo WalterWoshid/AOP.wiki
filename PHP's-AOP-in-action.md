@@ -1,5 +1,3 @@
-# PHP's AOP in action #
-
 - [**aop_add_before**](#aop_add_before)
   - [A simple advice execution](#a-simple-advice-execution)
   - [An advice that can interrupt the execution of a function / method](#an-advice-that-can-interrupt-the-execution-of-a-function--method)

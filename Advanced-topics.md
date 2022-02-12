@@ -1,5 +1,3 @@
-# Advanced topics #
-
 ## In which order will my pointcuts / advice will be resolved? ##
 
 The advices are executed in the registration order.

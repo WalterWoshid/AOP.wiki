@@ -19,7 +19,7 @@ function foo() {
     echo "I'm foo\n";
 }
 
-$adviceShowFoo = function () {
+$adviceShowFoo = function() {
     echo "After foo\n";
 };
 
